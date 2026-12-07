@@ -1,12 +1,6 @@
 <p align="center">
   <a href="https://varianwarrick.web.app/">
-    <img src="./assets/hero.svg" width="100%" alt="Muhammad Varian Warrick — UI/UX Designer and Flutter Developer" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/muhammad-varian-warrick/">
-    <img src="./assets/craft.svg" width="100%" alt="Craft and stack: Figma, Flutter, Dart, Firebase" />
+    <img src="./assets/hero-punishing.svg" width="100%" alt="Muhammad Varian Warrick — UI/UX Designer and Flutter Developer" />
   </a>
 </p>
 
