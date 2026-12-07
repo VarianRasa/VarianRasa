@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://varianwarrick.web.app/">
-    <img src="./assets/hero-blue-studio-reference.png" width="100%" alt="Muhammad Varian Warrick (VarianRasa) — UI/UX Designer and Flutter Developer" />
+    <img src="./assets/hero-blue-studio-cv.png" width="100%" alt="Muhammad Varian Warrick (VarianRasa) — Information Systems Fresh Graduate | Former UI/UX Design Intern at Jakarta Smart City" />
   </a>
 </p>
 
