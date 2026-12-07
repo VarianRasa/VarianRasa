@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://varianwarrick.web.app/">
-    <img src="./assets/hero-studio.svg" width="100%" alt="Muhammad Varian Warrick (VarianRasa) — UI/UX Designer and Flutter Developer" />
+    <img src="./assets/hero-studio-anime.png" width="100%" alt="Muhammad Varian Warrick (VarianRasa) — UI/UX Designer and Flutter Developer" />
   </a>
 </p>
 
